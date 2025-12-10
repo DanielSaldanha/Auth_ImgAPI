@@ -1,0 +1,6 @@
+@Auth_ImgAPI_HostAddress = http://localhost:5234
+
+GET {{Auth_ImgAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
